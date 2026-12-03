@@ -1,0 +1,30 @@
+[
+  {
+    "id": "wattpad-420521333",
+    "code": "LIT-01",
+    "title": "The Blink Executioner of Vespera Academy (TL English)",
+    "edition": "English Translation",
+    "publishedAt": "2026-11-10T00:00:00Z",
+    "cover": "https://img.wattpad.com/cover/420521333-288-k818138.jpg",
+    "url": "https://www.wattpad.com/story/420521333-the-blink-executioner-of-vespera-academy-tl",
+    "genres": ["Fantasy", "Academy", "Reincarnation"],
+    "summary": {
+      "id": "Edisi terjemahan bahasa Inggris yang mengikuti Ren Vane di dunia sihir modern Veridia, menghadapi ancaman Final Eclipse dengan perhitungan ruang yang presisi dan Void Staff.",
+      "en": "English translation edition following Ren Vane in the modern magic world of Veridia, navigating the impending Final Eclipse through spatial calculation and the Void Staff."
+    }
+  },
+  {
+    "id": "wattpad-420070620",
+    "code": "LIT-02",
+    "title": "The Blink Executioner of Vespera Academy",
+    "edition": "Bahasa Indonesia",
+    "publishedAt": "2026-11-04T00:00:00Z",
+    "cover": "https://img.wattpad.com/cover/420070620-288-k160728.jpg",
+    "url": "https://www.wattpad.com/story/420070620-the-blink-executioner-of-vespera-academy",
+    "genres": ["Fantasi", "Akademi", "Reinkarnasi"],
+    "summary": {
+      "id": "Edisi bahasa Indonesia kisah Ren Vane di Vespera Academy, memadukan pertarungan ruang taktis dan pertaruhan nasib dunia Veridia.",
+      "en": "Indonesian edition of Ren Vane's story at Vespera Academy, blending tactical spatial combat and high-stakes survival across Veridia."
+    }
+  }
+]

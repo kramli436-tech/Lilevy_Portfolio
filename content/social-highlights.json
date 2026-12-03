@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ig-lilevy-ae",
+    "code": "AMV-01",
+    "platform": "instagram",
+    "handle": "@lilevy_ae",
+    "title": {
+      "id": "Arsip Anime Edit & Motion After Effects (@lilevy_ae)",
+      "en": "Anime Edit & After Effects Motion Archive (@lilevy_ae)"
+    },
+    "summary": {
+      "id": "Kumpulan proyek suntingan After Effects, sinkronisasi ketukan audio, dan transisi cepat langsung di profil Instagram resmi lilevy_ae.",
+      "en": "Collection of After Effects edits, beat-synced motion cuts, and fast transitions hosted on the official lilevy_ae Instagram profile."
+    },
+    "tool": "After Effects",
+    "thumbnail": "https://i4.ytimg.com/vi/7QJcEHfaEjM/hqdefault.jpg",
+    "url": "https://www.instagram.com/lilevy_ae?knvt=MXA2NXh5ZnBmcWZseQ==",
+    "publishedAt": "2026-11-18T00:00:00Z"
+  },
+  {
+    "id": "tt-lilevy-amv",
+    "code": "AMV-02",
+    "platform": "tiktok",
+    "handle": "lilevy.amv",
+    "title": {
+      "id": "Klip Pendek AMV & Eksperimen Transisi (TikTok)",
+      "en": "Short-Form AMV Clips & Transition Experiments (TikTok)"
+    },
+    "summary": {
+      "id": "Klip pendek berformat vertikal, cuplikan remake AMV, dan pembaruan karya visual di kanal TikTok resmi.",
+      "en": "Vertical short-form clips, AMV remake cuts, and visual work updates on the official TikTok channel."
+    },
+    "tool": "AMV / Vertical Edit",
+    "thumbnail": "https://raw.githubusercontent.com/kramli436-tech/Lilevy_Comics/main/lilevy-comics-showcase.jpeg",
+    "url": "https://vm.tiktok.com/ZS9Pcf8q8hGbw-h03kq/",
+    "publishedAt": "2026-11-16T00:00:00Z"
+  }
+]

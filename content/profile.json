@@ -1,0 +1,112 @@
+{
+  "fullName": "Muhamad Ramli Kusuma Wardhana",
+  "callsign": "Lilevy",
+  "handle": "@ramli_rpl",
+  "githubUsername": "kramli436-tech",
+  "youtubeChannelId": "UC9Hidbmd7-cTS2xplPsqTkg",
+  "bloggerFeedUrl": "https://muhamadramlikw.blogspot.com/feeds/posts/default?alt=json&max-results=100",
+  "affiliation": {
+    "id": "Rekayasa Perangkat Lunak (RPL), Universitas Muhammadiyah Cileungsi",
+    "en": "Software Engineering (RPL), Universitas Muhammadiyah Cileungsi"
+  },
+  "avatars": {
+    "primary": "https://avatars.githubusercontent.com/u/237719871?v=4",
+    "youtube": "https://yt3.googleusercontent.com/MVC6PoSh3BxedPTZmg4VGurXKm8eeJeIg7fYGzlNYzsql7428niZwqjgC8QussIxhxUSqlUzrLc=s900-c-k-c0x00ffffff-no-rj"
+  },
+  "bio": {
+    "id": "Mahasiswa Rekayasa Perangkat Lunak yang membangun utilitas Android dan Windows dari nol, menulis catatan teknis sistem digital, menyunting anime edit di After Effects, serta menulis dan menerjemahkan fiksi fantasi dengan nama pena Lilevy.",
+    "en": "Software Engineering student building Android and Windows utilities from scratch, writing technical digital-systems notes, crafting anime edits in After Effects, and writing and translating fantasy fiction under the pen name Lilevy."
+  },
+  "disciplines": [
+    {
+      "code": "DISC-01",
+      "label": { "id": "Aplikasi Android & Desktop", "en": "Android & Desktop Apps" },
+      "detail": {
+        "id": "Kotlin, Jetpack Compose, Python, ONNX, Stockfish, utilitas mirroring Windows.",
+        "en": "Kotlin, Jetpack Compose, Python, ONNX, Stockfish, Windows low-latency mirroring utilities."
+      }
+    },
+    {
+      "code": "DISC-02",
+      "label": { "id": "Sistem Digital & Web", "en": "Digital Systems & Web" },
+      "detail": {
+        "id": "Organisasi komputer, gerbang logika, jaringan biner, serta pengembangan antarmuka web modern.",
+        "en": "Computer organization, logic gates, binary networking, and modern web interface engineering."
+      }
+    },
+    {
+      "code": "DISC-03",
+      "label": { "id": "Motion & Anime Edit (AMV)", "en": "Motion & Anime Edits (AMV)" },
+      "detail": {
+        "id": "Suntingan ritmis After Effects, transisi sinkronisasi audio, dan demo aplikasi di YouTube, Instagram, serta TikTok.",
+        "en": "Rhythmic After Effects edits, audio-synced transitions, and app demos across YouTube, Instagram, and TikTok."
+      }
+    },
+    {
+      "code": "DISC-04",
+      "label": { "id": "Fiksi Fantasi & Catatan Teknis", "en": "Fantasy Fiction & Technical Notes" },
+      "detail": {
+        "id": "Novel dan terjemahan bahasa Inggris di Wattpad (L1levy) serta arsip artikel teknis di Blogger.",
+        "en": "Fiction and English translations on Wattpad (L1levy) alongside technical computer-science articles on Blogger."
+      }
+    }
+  ],
+  "channels": [
+    {
+      "id": "github",
+      "code": "CH-01",
+      "name": "GitHub",
+      "handle": "kramli436-tech",
+      "role": { "id": "Kode Sumber & File Unduhan Rilis", "en": "Source Code & Direct Release Downloads" },
+      "url": "https://github.com/kramli436-tech"
+    },
+    {
+      "id": "youtube",
+      "code": "CH-02",
+      "name": "YouTube",
+      "handle": "@ramli_rpl",
+      "role": { "id": "Demo Aplikasi, Materi RPL & Edit Video", "en": "App Demos, RPL Coursework & Video Edits" },
+      "url": "https://youtube.com/@ramli_rpl?si=5tNh2X252d0jlIA8"
+    },
+    {
+      "id": "blogger",
+      "code": "CH-03",
+      "name": "Blogger",
+      "handle": "muhamadramlikw.blogspot.com",
+      "role": { "id": "Artikel Sistem Digital & Organisasi Komputer", "en": "Digital Systems & Computer Organization Articles" },
+      "url": "https://muhamadramlikw.blogspot.com/?m=1"
+    },
+    {
+      "id": "wattpad",
+      "code": "CH-04",
+      "name": "Wattpad",
+      "handle": "L1levy",
+      "role": { "id": "Novel Fantasi & Terjemahan Inggris", "en": "Fantasy Novels & English Translations" },
+      "url": "https://www.wattpad.com/user/L1levy"
+    },
+    {
+      "id": "instagram",
+      "code": "CH-05",
+      "name": "Instagram",
+      "handle": "@lilevy_ae",
+      "role": { "id": "Anime Edit & Motion After Effects", "en": "Anime Edits & After Effects Motion" },
+      "url": "https://www.instagram.com/lilevy_ae?knvt=MXA2NXh5ZnBmcWZseQ=="
+    },
+    {
+      "id": "tiktok",
+      "code": "CH-06",
+      "name": "TikTok",
+      "handle": "lilevy.amv",
+      "role": { "id": "Klip Pendek AMV & Pembaruan Cepat", "en": "Short AMV Clips & Quick Updates" },
+      "url": "https://vm.tiktok.com/ZS9Pcf8q8hGbw-h03kq/"
+    },
+    {
+      "id": "facebook",
+      "code": "CH-07",
+      "name": "Facebook",
+      "handle": "Muhamad Ramli",
+      "role": { "id": "Pembaruan Publik & Komunitas", "en": "Public Updates & Community Relay" },
+      "url": "https://www.facebook.com/profile.php?id=61555030996402"
+    }
+  ]
+}

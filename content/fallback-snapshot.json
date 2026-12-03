@@ -1,0 +1,267 @@
+{
+  "syncedAt": "2026-12-02T14:45:00Z",
+  "repos": [
+    {
+      "name": "AndroidMirror",
+      "code": "PRJ-01",
+      "htmlUrl": "https://github.com/kramli436-tech/AndroidMirror",
+      "description": "Aplikasi mirroring Android ke laptop Windows (video UHD + audio + kontrol keyboard & mouse + OBS Studio) yang dibangun 100% dari nol, tanpa root dan tanpa install APK di HP.",
+      "language": "C++ / Windows",
+      "stars": 1,
+      "forks": 0,
+      "updatedAt": "2026-11-21T14:06:20Z",
+      "homepage": null,
+      "defaultBranch": "main",
+      "sourceZipUrl": "https://github.com/kramli436-tech/AndroidMirror/archive/refs/heads/main.zip",
+      "previewImage": "https://raw.githubusercontent.com/kramli436-tech/AndroidMirror/main/Screenshot.png",
+      "releases": [
+        {
+          "tag": "v1.2.0",
+          "name": "AndroidMirror v1.2.0: Low-Latency Mirroring (FHD 30-120 FPS, Audio, Gaming & OBS Studio)",
+          "publishedAt": "2026-11-21T13:59:23Z",
+          "body": "Low-latency Android to Windows screen mirroring with UHD video, audio forwarding, keyboard/mouse input, and OBS Studio compatibility without root or phone APK installation.",
+          "htmlUrl": "https://github.com/kramli436-tech/AndroidMirror/releases/tag/v1.2.0",
+          "assets": [
+            {
+              "name": "AndroidMirror-v1.2.0-win64.zip",
+              "sizeBytes": 7119831,
+              "sizeLabel": "6.79 MB",
+              "downloadCount": 3,
+              "downloadUrl": "https://github.com/kramli436-tech/AndroidMirror/releases/download/v1.2.0/AndroidMirror-v1.2.0-win64.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lilevy_Comics",
+      "code": "PRJ-02",
+      "htmlUrl": "https://github.com/kramli436-tech/Lilevy_Comics",
+      "description": "Lilevy Comics (com.lilevy.comics) adalah aplikasi pembaca komik Android (Manga, Manhwa, dan Manhua) berbasis Kotlin dan Jetpack Compose dengan antarmuka editorial yang bersih, cepat, mendukung pembacaan offline, serta 100% bebas iklan dan pop-up.",
+      "language": "Kotlin / Jetpack Compose",
+      "stars": 1,
+      "forks": 0,
+      "updatedAt": "2026-11-17T09:22:02Z",
+      "homepage": null,
+      "defaultBranch": "main",
+      "sourceZipUrl": "https://github.com/kramli436-tech/Lilevy_Comics/archive/refs/heads/main.zip",
+      "previewImage": "https://raw.githubusercontent.com/kramli436-tech/Lilevy_Comics/main/lilevy-comics-showcase.jpeg",
+      "releases": [
+        {
+          "tag": "4.0.0",
+          "name": "Lilevy_Comics 4.0.0",
+          "publishedAt": "2026-11-17T08:42:45Z",
+          "body": "Android APK release of Lilevy Comics (Manga, Manhwa, Manhua reader built with Kotlin and Jetpack Compose, offline reading, zero ads).",
+          "htmlUrl": "https://github.com/kramli436-tech/Lilevy_Comics/releases/tag/4.0.0",
+          "assets": [
+            {
+              "name": "app-release.apk",
+              "sizeBytes": 2569011,
+              "sizeLabel": "2.45 MB",
+              "downloadCount": 3,
+              "downloadUrl": "https://github.com/kramli436-tech/Lilevy_Comics/releases/download/4.0.0/app-release.apk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chess-Assistant-Auto-Move-Tool",
+      "code": "PRJ-03",
+      "htmlUrl": "https://github.com/kramli436-tech/Chess-Assistant-Auto-Move-Tool",
+      "description": "A fully offline chess position evaluator and autoplayer for Windows. Uses ONNX for 2D board detection and Stockfish 19 for instant best-move analysis.",
+      "language": "Python",
+      "stars": 1,
+      "forks": 1,
+      "updatedAt": "2026-09-18T14:38:15Z",
+      "homepage": null,
+      "defaultBranch": "main",
+      "sourceZipUrl": "https://github.com/kramli436-tech/Chess-Assistant-Auto-Move-Tool/archive/refs/heads/main.zip",
+      "previewImage": "https://raw.githubusercontent.com/kramli436-tech/Chess-Assistant-Auto-Move-Tool/main/assets/Logo.jpg",
+      "releases": [
+        {
+          "tag": "V2.2.0",
+          "name": "RAMURI V2.2.0",
+          "publishedAt": "2026-09-18T14:32:14Z",
+          "body": "Offline Windows executable combining ONNX 2D board recognition and Stockfish 19 analysis.",
+          "htmlUrl": "https://github.com/kramli436-tech/Chess-Assistant-Auto-Move-Tool/releases/tag/V2.2.0",
+          "assets": [
+            {
+              "name": "RAMURI.exe",
+              "sizeBytes": 215178280,
+              "sizeLabel": "205.21 MB",
+              "downloadCount": 12,
+              "downloadUrl": "https://github.com/kramli436-tech/Chess-Assistant-Auto-Move-Tool/releases/download/V2.2.0/RAMURI.exe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sistemdigital",
+      "code": "PRJ-04",
+      "htmlUrl": "https://github.com/kramli436-tech/Sistemdigital",
+      "description": "Repositori materi dan simulasi web Sistem Digital.",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-02T11:25:10Z",
+      "homepage": null,
+      "defaultBranch": "main",
+      "sourceZipUrl": "https://github.com/kramli436-tech/Sistemdigital/archive/refs/heads/main.zip",
+      "previewImage": null,
+      "releases": []
+    },
+    {
+      "name": "Orkomsistemdigital",
+      "code": "PRJ-05",
+      "htmlUrl": "https://github.com/kramli436-tech/Orkomsistemdigital",
+      "description": "Implementasi Python dan diagram konversi bilangan untuk Organisasi Komputer dan Sistem Digital.",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "updatedAt": "2026-10-05T12:04:40Z",
+      "homepage": null,
+      "defaultBranch": "main",
+      "sourceZipUrl": "https://github.com/kramli436-tech/Orkomsistemdigital/archive/refs/heads/main.zip",
+      "previewImage": "https://raw.githubusercontent.com/kramli436-tech/Orkomsistemdigital/main/bilangan%20desimal%20ke%20biner.drawio.png",
+      "releases": []
+    },
+    {
+      "name": "Lilevy_Games",
+      "code": "PRJ-06",
+      "htmlUrl": "https://github.com/kramli436-tech/Lilevy_Games",
+      "description": "Eksperimen proyek web interaktif Lilevy Games yang dipublikasikan langsung di Vercel.",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "updatedAt": "2026-08-31T01:45:56Z",
+      "homepage": "https://lilevy-games.vercel.app",
+      "defaultBranch": "main",
+      "sourceZipUrl": "https://github.com/kramli436-tech/Lilevy_Games/archive/refs/heads/main.zip",
+      "previewImage": null,
+      "releases": []
+    }
+  ],
+  "bloggerPosts": [
+    {
+      "id": "blogger-1",
+      "title": "AND DAN OR DALAM SISTEM DIGITAL DAN ORGANISASI KOMPUTER",
+      "publishedAt": "2026-11-16T04:26:00.022-08:00",
+      "updatedAt": "2026-11-16T04:26:00.022-08:00",
+      "url": "https://muhamadramlikw.blogspot.com/2026/11/and-dan-or-dalam-sistem-digital-dan.html",
+      "labels": ["Sistem Digital"],
+      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJS5sti4GHJjE1yqgJaU56ujIwU15aBfCiHuciI0QJnoz2bTGVHGvcg9EXfljAnhDFmo1ShuhrUvtQYEYdWyIQDguqvv_dE5zefKncf1YgDJovvUuZn5_5abiSp7NHxP5OnqpguesF13pTzM32Fb1qKdbsSSg05ULZPHd5HGZw7Gee-hhd5I5lev1oEKlt/s1200/Screenshot%202026-11-16%20174810.png",
+      "excerpt": "Pembahasan konsep gerbang logika AND dan OR beserta penerapannya pada rangkaian sistem digital dan organisasi komputer.",
+      "contentHtml": "<p>Pembahasan konsep gerbang logika AND dan OR beserta penerapannya pada rangkaian sistem digital dan organisasi komputer. Buka tautan asli di Blogger untuk membaca materi lengkap beserta tabel kebenaran dan tangkapan layar.</p>"
+    },
+    {
+      "id": "blogger-2",
+      "title": "Penjelasan Bilangan Biner, IP Address, dan ICMP (Ping & Tracert)",
+      "publishedAt": "2026-11-15T04:40:23.922-08:00",
+      "updatedAt": "2026-11-15T04:40:23.922-08:00",
+      "url": "https://muhamadramlikw.blogspot.com/2026/11/penjelasan-bilangan-biner-ip-address.html",
+      "labels": ["Jaringan & Biner"],
+      "thumbnail": null,
+      "excerpt": "Ringkasan representasi bilangan biner, struktur pengalamatan IP Address, serta cara kerja protokol ICMP pada perintah Ping dan Tracert.",
+      "contentHtml": "<p>Ringkasan representasi bilangan biner, struktur pengalamatan IP Address, serta cara kerja protokol ICMP pada perintah Ping dan Tracert.</p>"
+    },
+    {
+      "id": "blogger-3",
+      "title": "Analisis Kinerja CPU dan Manajemen Proses Windows Saat Beban Penuh Menggunakan Task Manager",
+      "publishedAt": "2026-11-14T21:13:58.617-08:00",
+      "updatedAt": "2026-11-14T21:13:58.617-08:00",
+      "url": "https://muhamadramlikw.blogspot.com/2026/11/analisis-kinerja-cpu-dan-manajemen.html",
+      "labels": ["Organisasi Komputer"],
+      "thumbnail": null,
+      "excerpt": "Observasi pemanfaatan CPU, thread, dan manajemen proses sistem operasi Windows saat beban penuh melalui Task Manager.",
+      "contentHtml": "<p>Observasi pemanfaatan CPU, thread, dan manajemen proses sistem operasi Windows saat beban penuh melalui Task Manager.</p>"
+    },
+    {
+      "id": "blogger-4",
+      "title": "Tugas Pertemuan 7 - (Sistem digital Orkom)",
+      "publishedAt": "2026-10-21T06:46:30.387-07:00",
+      "updatedAt": "2026-10-21T06:46:30.387-07:00",
+      "url": "https://muhamadramlikw.blogspot.com/2026/10/tugas-pertemuan-7-sistem-digital-orkom.html",
+      "labels": ["Sistem Digital"],
+      "thumbnail": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgu-3Y2ZeSFpm4ZCks-BAbevWSHCsqgYXjUk2PdLlB0tMgm35PxA-C6eevLCCsz6R94RqQJvOOTZIT6Svga3aHsdq213QTf6oxzMJDqrYH7yGvDjT0Xw6yIEplycnCyomkP0ruldtJOhUNM09SQcPBeRhijNKdWF203TSwz-0RIkB8u3mgouMVoaH6f9Z2R/s1200/112754.jpg",
+      "excerpt": "Catatan dan dokumentasi tugas pertemuan ke-7 mata kuliah Sistem Digital dan Organisasi Komputer.",
+      "contentHtml": "<p>Catatan dan dokumentasi tugas pertemuan ke-7 mata kuliah Sistem Digital dan Organisasi Komputer.</p>"
+    },
+    {
+      "id": "blogger-5",
+      "title": "Mengenal Perbedaan CPU, GPU, dan NPU Serta Evolusi Prosesor Intel (1971-2026)",
+      "publishedAt": "2026-09-21T05:47:48.196-07:00",
+      "updatedAt": "2026-09-21T05:47:48.196-07:00",
+      "url": "https://muhamadramlikw.blogspot.com/2026/09/mengenal-perbedaan-cpu-gpu-dan-npu.html",
+      "labels": ["Arsitektur Prosesor"],
+      "thumbnail": null,
+      "excerpt": "Perbandingan fungsi CPU, GPU, dan NPU pada komputasi modern serta garis waktu evolusi prosesor Intel dari 1971 hingga 2026.",
+      "contentHtml": "<p>Perbandingan fungsi CPU, GPU, dan NPU pada komputasi modern serta garis waktu evolusi prosesor Intel dari 1971 hingga 2026.</p>"
+    },
+    {
+      "id": "blogger-6",
+      "title": "Pengenalan Komponen Komputer: Fungsi CPU, RAM, Input, dan Output",
+      "publishedAt": "2026-09-21T05:12:32.125-07:00",
+      "updatedAt": "2026-09-21T05:12:32.125-07:00",
+      "url": "https://muhamadramlikw.blogspot.com/2026/09/pengenalan-komponen-komputer-fungsi-cpu.html",
+      "labels": ["Dasar Komputer"],
+      "thumbnail": null,
+      "excerpt": "Pengantar arsitektur dasar perangkat keras komputer mencakup peran unit pemrosesan sentral (CPU), memori kerja RAM, perangkat input, dan output.",
+      "contentHtml": "<p>Pengantar arsitektur dasar perangkat keras komputer mencakup peran unit pemrosesan sentral (CPU), memori kerja RAM, perangkat input, dan output.</p>"
+    },
+    {
+      "id": "blogger-7",
+      "title": "Pertemuan 1 Organisasi Komputer Dan Sistem Digital",
+      "publishedAt": "2026-09-07T05:36:42.291-07:00",
+      "updatedAt": "2026-09-07T05:36:42.291-07:00",
+      "url": "https://muhamadramlikw.blogspot.com/2026/09/pertemuan-1-organisasi-komputer-dan.html",
+      "labels": ["Organisasi Komputer"],
+      "thumbnail": null,
+      "excerpt": "Catatan kuliah pertemuan pertama membahas ruang lingkup organisasi komputer dan dasar sistem digital.",
+      "contentHtml": "<p>Catatan kuliah pertemuan pertama membahas ruang lingkup organisasi komputer dan dasar sistem digital.</p>"
+    }
+  ],
+  "youtubeVideos": [
+    {
+      "id": "IyApvsjARqg",
+      "title": "Aplikasi Baca Komik Hidden Gem: Lilevy Comics! 100% Gratis #shorts #komik #animeindonesia",
+      "publishedAt": "2026-11-29T20:14:05+00:00",
+      "url": "https://www.youtube.com/watch?v=IyApvsjARqg",
+      "thumbnail": "https://i2.ytimg.com/vi/IyApvsjARqg/hqdefault.jpg",
+      "description": "Cuplikan singkat aplikasi baca komik Android Lilevy Comics yang bebas iklan dan tersedia di GitHub."
+    },
+    {
+      "id": "F5fSTxu-dWE",
+      "title": "Tugas Gerbang Logika And, OR, NOT - Ramli - Universitas Muhammadiyah Cileungsi",
+      "publishedAt": "2026-11-28T12:17:43+00:00",
+      "url": "https://www.youtube.com/watch?v=F5fSTxu-dWE",
+      "thumbnail": "https://i3.ytimg.com/vi/F5fSTxu-dWE/hqdefault.jpg",
+      "description": "Penjelasan gerbang logika dasar AND, OR, dan NOT untuk tugas kuliah RPL Universitas Muhammadiyah Cileungsi."
+    },
+    {
+      "id": "JtIkslq2dY0",
+      "title": "Live Stream Ramli",
+      "publishedAt": "2026-11-15T11:19:32+00:00",
+      "url": "https://www.youtube.com/watch?v=JtIkslq2dY0",
+      "thumbnail": "https://i3.ytimg.com/vi/JtIkslq2dY0/hqdefault.jpg",
+      "description": "Rekaman siaran langsung di kanal YouTube @ramli_rpl."
+    },
+    {
+      "id": "7QJcEHfaEjM",
+      "title": "Ain't in LA | Chitose-kun wa Ramune Bin no Naka Edit - Remake by AZSKUN",
+      "publishedAt": "2026-11-14T06:42:38+00:00",
+      "url": "https://www.youtube.com/watch?v=7QJcEHfaEjM",
+      "thumbnail": "https://i4.ytimg.com/vi/7QJcEHfaEjM/hqdefault.jpg",
+      "description": "Anime edit Chitose-kun wa Ramune Bin no Naka."
+    },
+    {
+      "id": "D52SuyTy-i8",
+      "title": "PEMBAHASAN MATERI DAN JURNAL TERKAIT CPU - Ramli - TUGAS RPL SMT 1 Univ. Muhammaiyah Cileungsi",
+      "publishedAt": "2026-11-07T22:34:47+00:00",
+      "url": "https://www.youtube.com/watch?v=D52SuyTy-i8",
+      "thumbnail": "https://i1.ytimg.com/vi/D52SuyTy-i8/hqdefault.jpg",
+      "description": "Pembahasan materi arsitektur CPU dan tinjauan jurnal untuk tugas semester 1 RPL."
+    }
+  ]
+}
