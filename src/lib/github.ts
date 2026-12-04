@@ -21,6 +21,13 @@ const KNOWN_PREVIEW_IMAGES: Record<string, string> = {
     "https://raw.githubusercontent.com/kramli436-tech/Orkomsistemdigital/main/bilangan%20desimal%20ke%20biner.drawio.png"
 };
 
+const KNOWN_ALT_DOWNLOADS: Record<string, { url: string; label: string }> = {
+  Lilevy_Comics: {
+    url: "https://www.mediafire.com/file/2btcpnm0sg4ysi1/Lilevy_Comics_V4.0.0.apk/file",
+    label: "MediaFire"
+  }
+};
+
 interface RawGithubRepo {
   name: string;
   html_url: string;
@@ -111,12 +118,17 @@ export function sortAndIndexFeaturedRepos(
     return new Date(b.updatedAt).getTime() - new Date(a.updatedAt).getTime();
   });
 
-  return sorted.map((repo) => ({
-    ...repo,
-    code: repo.name.toLowerCase() === PRIMARY_REPO_NAME.toLowerCase() ? "Utama" : "GitHub",
-    isPinned: pinnedOrder.has(repo.name.toLowerCase()),
-    isPrimary: repo.name.toLowerCase() === PRIMARY_REPO_NAME.toLowerCase()
-  }));
+  return sorted.map((repo) => {
+    const alt = KNOWN_ALT_DOWNLOADS[repo.name];
+    return {
+      ...repo,
+      code: repo.name.toLowerCase() === PRIMARY_REPO_NAME.toLowerCase() ? "Utama" : "GitHub",
+      altDownloadUrl: repo.altDownloadUrl ?? alt?.url ?? null,
+      altDownloadLabel: repo.altDownloadLabel ?? alt?.label ?? null,
+      isPinned: pinnedOrder.has(repo.name.toLowerCase()),
+      isPrimary: repo.name.toLowerCase() === PRIMARY_REPO_NAME.toLowerCase()
+    };
+  });
 }
 
 export async function fetchGithubRepos(

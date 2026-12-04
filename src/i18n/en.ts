@@ -40,6 +40,7 @@ export const dictEn: Dictionary = {
     wallpaperPaused: "PAUSED",
     primaryProjectTag: "Flagship · Android",
     quickDownload: "Download APK",
+    altDownload: "Mirror",
     tickerPause: "Pause status ticker",
     tickerPlay: "Resume status ticker",
     tickerItems: [
@@ -93,6 +94,7 @@ export const dictEn: Dictionary = {
     noBinaryTitle: "No compiled binary release published yet",
     noBinaryBody: "This repository is distributed as open source code. Download the source ZIP archive or inspect the repository on GitHub.",
     downloadAsset: "Download File",
+    altDownload: "Mirror Download",
     downloadSourceZip: "Download Source ZIP",
     openGithub: "Open on GitHub",
     openLiveDemo: "Open Live Demo",

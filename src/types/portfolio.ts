@@ -55,6 +55,8 @@ export interface GithubRepoItem {
   defaultBranch: string;
   sourceZipUrl: string;
   previewImage: string | null;
+  altDownloadUrl?: string | null;
+  altDownloadLabel?: string | null;
   releases: GithubRelease[];
   isPinned?: boolean;
   isPrimary?: boolean;

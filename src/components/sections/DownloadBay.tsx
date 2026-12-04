@@ -274,16 +274,35 @@ export function DownloadBay({ repos }: DownloadBayProps) {
                               {asset.downloadCount}
                             </p>
                           </div>
-                          <a
-                            href={asset.downloadUrl}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            onClick={() => play("confirm")}
-                            className="gfx-btn-primary inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-full px-5 font-display text-xs font-bold tracking-wider uppercase"
-                          >
-                            <DownloadIcon className="h-4 w-4" />
-                            <span>{t.downloads.downloadAsset}</span>
-                          </a>
+                          <div className="flex flex-wrap items-center gap-2">
+                            <a
+                              href={asset.downloadUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              onClick={() => play("confirm")}
+                              className="gfx-btn-primary inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-full px-5 font-display text-xs font-bold tracking-wider uppercase"
+                            >
+                              <DownloadIcon className="h-4 w-4" />
+                              <span>{t.downloads.downloadAsset}</span>
+                            </a>
+                            {activeRepo.altDownloadUrl && (
+                              <a
+                                href={activeRepo.altDownloadUrl}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                onClick={() => play("confirm")}
+                                className="gfx-btn-outline inline-flex min-h-11 shrink-0 items-center justify-center gap-1.5 rounded-full px-4 font-mono-tech text-xs font-bold tracking-wider uppercase"
+                              >
+                                <span>
+                                  {t.downloads.altDownload}
+                                  {activeRepo.altDownloadLabel
+                                    ? ` (${activeRepo.altDownloadLabel})`
+                                    : ""}
+                                </span>
+                                <ExternalIcon className="h-3.5 w-3.5" />
+                              </a>
+                            )}
+                          </div>
                         </div>
                       ))}
                     </div>
@@ -318,6 +337,23 @@ export function DownloadBay({ repos }: DownloadBayProps) {
                         <DownloadIcon className="h-4 w-4" />
                         <span>{t.downloads.downloadSourceZip}</span>
                       </a>
+                      {activeRepo.altDownloadUrl && (
+                        <a
+                          href={activeRepo.altDownloadUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={() => play("confirm")}
+                          className="gfx-btn-outline inline-flex min-h-11 items-center gap-1.5 rounded-full px-4 font-mono-tech text-xs font-bold tracking-wider uppercase"
+                        >
+                          <span>
+                            {t.downloads.altDownload}
+                            {activeRepo.altDownloadLabel
+                              ? ` (${activeRepo.altDownloadLabel})`
+                              : ""}
+                          </span>
+                          <ExternalIcon className="h-3.5 w-3.5" />
+                        </a>
+                      )}
                     </div>
                   </div>
                 )}

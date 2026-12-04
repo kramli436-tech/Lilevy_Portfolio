@@ -38,6 +38,7 @@ export const dictId = {
     wallpaperPaused: "JEDA",
     primaryProjectTag: "Proyek Utama · Android",
     quickDownload: "Unduh APK",
+    altDownload: "Alt",
     tickerPause: "Jeda pita status",
     tickerPlay: "Jalankan pita status",
     tickerItems: [
@@ -91,6 +92,7 @@ export const dictId = {
     noBinaryTitle: "Belum ada berkas instalasi biner pada rilis",
     noBinaryBody: "Repositori ini tersedia sebagai kode sumber terbuka. Kamu tetap dapat mengunduh paket arsip ZIP atau meninjau langsung di GitHub.",
     downloadAsset: "Unduh Berkas",
+    altDownload: "Unduh Alternatif",
     downloadSourceZip: "Unduh Source ZIP",
     openGithub: "Buka di GitHub",
     openLiveDemo: "Buka Demo Web",
@@ -169,6 +171,7 @@ export type Dictionary = {
     wallpaperPaused: string;
     primaryProjectTag: string;
     quickDownload: string;
+    altDownload: string;
     tickerPause: string;
     tickerPlay: string;
     tickerItems: readonly string[];

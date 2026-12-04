@@ -5,7 +5,7 @@ import { useLanguage } from "@/i18n/LanguageContext";
 import { useUiAudio } from "@/lib/audio";
 import { MagneticWrap } from "@/components/motion/MotionPrimitives";
 import { CipherDecodeText } from "@/components/motion/TextEffects";
-import { DownloadIcon } from "@/components/icons/TacticalIcons";
+import { DownloadIcon, ExternalIcon } from "@/components/icons/TacticalIcons";
 
 interface HeroStageProps {
   repos: GithubRepoItem[];
@@ -111,8 +111,8 @@ export function HeroStage({ repos, onSectionJump }: HeroStageProps) {
             {primaryRepo && (
               <div className="gfx-shimmer-card mt-5 overflow-hidden rounded-xl border border-[#7ec8ff]/28 bg-white/5">
                 <div aria-hidden="true" className="astral-accent-line h-px w-full" />
-                <div className="flex flex-wrap items-center justify-between gap-3 p-3">
-                  <div className="flex min-w-0 flex-1 items-center gap-3">
+                <div className="p-3">
+                  <div className="flex min-w-0 items-center gap-3">
                     {primaryRepo.previewImage && (
                       <img
                         src={primaryRepo.previewImage}
@@ -122,7 +122,7 @@ export function HeroStage({ repos, onSectionJump }: HeroStageProps) {
                         className="h-11.5 w-11.5 shrink-0 rounded-lg border border-white/25 object-cover"
                       />
                     )}
-                    <div className="min-w-0">
+                    <div className="min-w-0 flex-1">
                       <div className="flex flex-wrap items-center gap-1.5 font-mono-tech text-[10px]">
                         <span className="rounded-md border border-[#d0bdff]/35 bg-[#d0bdff]/12 px-2 py-0.5 font-bold text-[#e2d4ff]">
                           {t.hero.primaryProjectTag}
@@ -139,16 +139,35 @@ export function HeroStage({ repos, onSectionJump }: HeroStageProps) {
                       </p>
                     </div>
                   </div>
-                  <a
-                    href={primaryAsset?.downloadUrl || primaryRepo.sourceZipUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={() => play("confirm")}
-                    className="gfx-btn-outline inline-flex min-h-11 items-center gap-1.5 rounded-xl px-3.5 font-mono-tech text-[11px] font-bold tracking-wider uppercase"
-                  >
-                    <DownloadIcon className="h-3.5 w-3.5" />
-                    <span>{t.hero.quickDownload}</span>
-                  </a>
+                  <div className="mt-2.5 grid grid-cols-1 gap-2 sm:grid-cols-2">
+                    <a
+                      href={primaryAsset?.downloadUrl || primaryRepo.sourceZipUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={() => play("confirm")}
+                      className="gfx-btn-outline inline-flex min-h-11 items-center justify-center gap-1.5 rounded-xl px-2.5 font-mono-tech text-[10.5px] font-bold tracking-[0.06em] whitespace-nowrap uppercase"
+                    >
+                      <DownloadIcon className="h-3.5 w-3.5 shrink-0" />
+                      <span>{t.hero.quickDownload}</span>
+                    </a>
+                    {primaryRepo.altDownloadUrl && (
+                      <a
+                        href={primaryRepo.altDownloadUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        onClick={() => play("confirm")}
+                        aria-label={`${t.downloads.altDownload} ${primaryRepo.name}${primaryRepo.altDownloadLabel ? ` (${primaryRepo.altDownloadLabel})` : ""}`}
+                        className="gfx-btn-outline inline-flex min-h-11 items-center justify-center gap-1.5 rounded-xl px-2.5 font-mono-tech text-[10.5px] font-bold tracking-[0.06em] whitespace-nowrap uppercase"
+                      >
+                        <span>
+                          {primaryRepo.altDownloadLabel
+                            ? `${t.hero.altDownload}: ${primaryRepo.altDownloadLabel}`
+                            : t.hero.altDownload}
+                        </span>
+                        <ExternalIcon className="h-3.5 w-3.5 shrink-0" />
+                      </a>
+                    )}
+                  </div>
                 </div>
               </div>
             )}
