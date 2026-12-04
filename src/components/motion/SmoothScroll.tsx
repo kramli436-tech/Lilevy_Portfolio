@@ -127,7 +127,7 @@ export function SmoothScroll() {
 
       e.preventDefault();
       updateBounds();
-      const offsetTop = hash === "#top" ? 0 : dest.getBoundingClientRect().top + window.scrollY - 82;
+      const offsetTop = hash === "#top" ? 0 : dest.getBoundingClientRect().top + window.scrollY - 16;
       currentY = window.scrollY;
       targetY = clampTarget(offsetTop);
       if (window.location.hash !== hash) {

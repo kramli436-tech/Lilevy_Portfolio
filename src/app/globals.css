@@ -37,7 +37,7 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    scroll-padding-top: 88px;
+    scroll-padding-top: 16px;
     background-color: var(--bg-canvas);
     color: var(--fg-body);
     font-family: var(--font-body), system-ui, sans-serif;

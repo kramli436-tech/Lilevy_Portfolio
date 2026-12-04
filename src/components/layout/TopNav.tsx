@@ -57,8 +57,8 @@ export function TopNav({ activeSection, onSectionJump }: TopNavProps) {
 
   return (
     <>
-      <header className="pointer-events-none sticky top-0 z-40 px-2.5 pt-2.5 sm:px-5">
-        <div className="liquid-glass-nav hud-scan-line pointer-events-auto mx-auto flex h-14 max-w-345 items-center justify-between gap-2.5 rounded-2xl px-3.5 sm:px-5">
+      <header className="relative z-40 px-2.5 pt-2.5 sm:px-5">
+        <div className="liquid-glass-nav hud-scan-line mx-auto flex h-14 max-w-345 items-center justify-between gap-2.5 rounded-2xl px-3.5 sm:px-5">
           <a
             href="#top"
             onClick={() => {
