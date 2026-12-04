@@ -51,13 +51,13 @@ export function RevealBlock({
 
   return (
     <motion.div
-      initial={{ opacity: 0, y: 26, clipPath: "inset(0 0 8% 0)" }}
-      whileInView={{ opacity: 1, y: 0, clipPath: "inset(0 0 0% 0)" }}
-      viewport={{ once: true, amount: 0.12 }}
+      initial={{ opacity: 0, y: 22 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.08 }}
       transition={{
         duration: 0.56,
         delay,
-        ease: [0.22, 1, 0.36, 1]
+        ease: [0.16, 1, 0.3, 1]
       }}
       className={className}
     >
@@ -97,19 +97,18 @@ export function TiltCard({ children, className = "" }: TiltCardProps) {
     <div
       onPointerMove={onPointerMove}
       onPointerLeave={onPointerLeave}
-      style={{ perspective: "1100px" }}
+      style={!prefersReduced && tilt.active ? { perspective: "1100px" } : undefined}
       className={className}
     >
       <div
-        style={{
-          transform:
-            prefersReduced || !tilt.active
-              ? "rotateX(0deg) rotateY(0deg)"
-              : `rotateX(${tilt.rx.toFixed(2)}deg) rotateY(${tilt.ry.toFixed(2)}deg)`,
-          transition: tilt.active
-            ? "transform 90ms ease-out"
-            : "transform 320ms cubic-bezier(0.22, 1, 0.36, 1)"
-        }}
+        style={
+          !prefersReduced && tilt.active
+            ? {
+                transform: `rotateX(${tilt.rx.toFixed(2)}deg) rotateY(${tilt.ry.toFixed(2)}deg)`,
+                transition: "transform 90ms ease-out"
+              }
+            : undefined
+        }
         className="relative h-full w-full"
       >
         {children}
@@ -187,6 +186,32 @@ export function CursorReticle() {
     let initialized = false;
     let rafId = 0;
 
+    const loop = () => {
+      const dx = tx - rx;
+      const dy = ty - ry;
+      rx += dx * 0.34;
+      ry += dy * 0.34;
+      if (ringWrapRef.current) {
+        ringWrapRef.current.style.transform = `translate3d(${rx.toFixed(2)}px, ${ry.toFixed(2)}px, 0)`;
+      }
+      if (Math.abs(dx) < 0.25 && Math.abs(dy) < 0.25) {
+        rx = tx;
+        ry = ty;
+        if (ringWrapRef.current) {
+          ringWrapRef.current.style.transform = `translate3d(${rx}px, ${ry}px, 0)`;
+        }
+        rafId = 0;
+        return;
+      }
+      rafId = window.requestAnimationFrame(loop);
+    };
+
+    const kickLoop = () => {
+      if (!rafId) {
+        rafId = window.requestAnimationFrame(loop);
+      }
+    };
+
     const onMove = (e: PointerEvent) => {
       if (e.pointerType !== "mouse") return;
       tx = e.clientX;
@@ -200,6 +225,7 @@ export function CursorReticle() {
       if (dotWrapRef.current) {
         dotWrapRef.current.style.transform = `translate3d(${tx}px, ${ty}px, 0)`;
       }
+      kickLoop();
       setVisible(true);
       const target = e.target;
       setInteractive(
@@ -221,22 +247,12 @@ export function CursorReticle() {
 
     const onLeave = () => setVisible(false);
 
-    const loop = () => {
-      rx += (tx - rx) * 0.34;
-      ry += (ty - ry) * 0.34;
-      if (ringWrapRef.current) {
-        ringWrapRef.current.style.transform = `translate3d(${rx.toFixed(2)}px, ${ry.toFixed(2)}px, 0)`;
-      }
-      rafId = window.requestAnimationFrame(loop);
-    };
-
     window.addEventListener("pointermove", onMove, { passive: true });
     window.addEventListener("pointerdown", onDown, { passive: true });
     document.addEventListener("mouseleave", onLeave);
-    rafId = window.requestAnimationFrame(loop);
 
     return () => {
-      window.cancelAnimationFrame(rafId);
+      if (rafId) window.cancelAnimationFrame(rafId);
       window.removeEventListener("pointermove", onMove);
       window.removeEventListener("pointerdown", onDown);
       document.removeEventListener("mouseleave", onLeave);

@@ -68,7 +68,7 @@ export function VideoLightbox({ video, onClose }: VideoLightboxProps) {
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.96, y: 8 }}
             transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
-            className="relative z-10 w-full max-w-4xl overflow-hidden rounded-3xl border border-(--border-subtle) bg-[#0d122a] shadow-2xl"
+            className="relative z-10 w-full max-w-4xl overflow-hidden rounded-2xl border border-white/22 bg-[#080d1e]/18 shadow-2xl backdrop-blur-sm"
           >
             <div className="flex items-center justify-between gap-4 border-b border-(--border-subtle) px-4 py-3.5 sm:px-5">
               <h2
@@ -102,7 +102,7 @@ export function VideoLightbox({ video, onClose }: VideoLightboxProps) {
               </div>
             </div>
 
-            <div className="aspect-video w-full bg-[#0d111c]">
+            <div className="aspect-video w-full bg-transparent">
               <iframe
                 src={`https://www.youtube-nocookie.com/embed/${video.id}?autoplay=1&rel=0`}
                 title={video.title}

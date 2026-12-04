@@ -202,9 +202,9 @@ export async function fetchLiveSocialFeeds(
     fbRes.status === "fulfilled" && Array.isArray(fbRes.value) && fbRes.value.length > 0;
 
   const instagramItems: SocialHighlightItem[] = igLive
-    ? igRes.value!.map((it, i) => ({
+    ? igRes.value!.map((it) => ({
         id: `ig-live-${it.id}`,
-        code: `IG-${String(i + 1).padStart(2, "0")}`,
+        code: "Instagram",
         platform: "instagram",
         handle: "@lilevy_ae",
         title: { id: it.title, en: it.title },
@@ -217,9 +217,9 @@ export async function fetchLiveSocialFeeds(
     : defaultIg;
 
   const tiktokItems: SocialHighlightItem[] = ttLive
-    ? ttRes.value!.map((it, i) => ({
+    ? ttRes.value!.map((it) => ({
         id: `tt-live-${it.id}`,
-        code: `TT-${String(i + 1).padStart(2, "0")}`,
+        code: "TikTok",
         platform: "tiktok",
         handle: "@lilevy.amv",
         title: { id: it.title, en: it.title },

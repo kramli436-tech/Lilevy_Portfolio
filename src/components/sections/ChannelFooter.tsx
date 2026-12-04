@@ -67,7 +67,7 @@ export function ChannelFooter({ onSectionJump }: ChannelFooterProps) {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => play("click")}
-              className="liquid-glass gfx-shimmer-card group flex min-h-26 flex-col justify-between rounded-2xl p-4 transition-all duration-200 hover:-translate-y-0.5 hover:border-(--accent-indigo)"
+              className="liquid-glass hud-frame gfx-shimmer-card group flex min-h-26 flex-col justify-between rounded-2xl p-4 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#7ec8ff]/70"
             >
               <div className="flex items-center justify-between gap-2">
                 <span className="inline-flex items-center gap-2.5 text-(--fg-primary)">
@@ -75,9 +75,6 @@ export function ChannelFooter({ onSectionJump }: ChannelFooterProps) {
                   <span className="font-display text-base font-bold">
                     {channel.name}
                   </span>
-                </span>
-                <span className="font-mono-tech rounded-md bg-(--accent-blush-bg) px-2 py-0.5 text-[10px] font-bold text-(--fg-primary)">
-                  {channel.code}
                 </span>
               </div>
 
@@ -99,7 +96,7 @@ export function ChannelFooter({ onSectionJump }: ChannelFooterProps) {
         <div className="mt-10 flex flex-col justify-between gap-3 border-t border-(--border-subtle) pt-6 text-xs text-(--fg-muted) sm:flex-row sm:items-center">
           <p>{t.channels.footerNote}</p>
           <p className="font-mono-tech">
-            LILEVY // MUHAMAD RAMLI ({new Date().getFullYear()})
+            Lilevy · Muhamad Ramli ({new Date().getFullYear()})
           </p>
         </div>
       </div>

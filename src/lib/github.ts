@@ -111,9 +111,9 @@ export function sortAndIndexFeaturedRepos(
     return new Date(b.updatedAt).getTime() - new Date(a.updatedAt).getTime();
   });
 
-  return sorted.map((repo, idx) => ({
+  return sorted.map((repo) => ({
     ...repo,
-    code: `PRJ-${String(idx + 1).padStart(2, "0")}`,
+    code: repo.name.toLowerCase() === PRIMARY_REPO_NAME.toLowerCase() ? "Utama" : "GitHub",
     isPinned: pinnedOrder.has(repo.name.toLowerCase()),
     isPrimary: repo.name.toLowerCase() === PRIMARY_REPO_NAME.toLowerCase()
   }));
@@ -184,7 +184,7 @@ export async function fetchGithubRepos(
       const branch = repo.default_branch || "main";
       return {
         name: repo.name,
-        code: "PRJ-00",
+        code: "GitHub",
         htmlUrl: repo.html_url,
         description: repo.description,
         language: repo.language,

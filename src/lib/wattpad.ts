@@ -51,7 +51,7 @@ export async function fetchWattpadWorks(
   const data = (await res.json()) as RawWattpadResponse;
   const stories = data.stories ?? [];
 
-  return stories.map((story, idx) => {
+  return stories.map((story) => {
     const langName = story.language?.name || "Bahasa Indonesia";
     const isEn = /english/i.test(langName) || /\benglish\b|\btl\b/i.test(story.title);
     const edition = isEn ? "English Edition" : "Edisi Indonesia";
@@ -62,7 +62,7 @@ export async function fetchWattpadWorks(
 
     return {
       id: `wp-${story.id}`,
-      code: `LIT-${String(idx + 1).padStart(2, "0")}`,
+      code: "Novel",
       title: story.title.trim(),
       edition,
       publishedAt: story.modifyDate || story.createDate || new Date().toISOString(),

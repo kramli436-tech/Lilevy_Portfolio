@@ -19,7 +19,7 @@
   },
   "disciplines": [
     {
-      "code": "DISC-01",
+      "code": "Apps",
       "label": { "id": "Aplikasi Android & Desktop", "en": "Android & Desktop Apps" },
       "detail": {
         "id": "Kotlin, Jetpack Compose, Python, ONNX, Stockfish, utilitas mirroring Windows.",
@@ -27,7 +27,7 @@
       }
     },
     {
-      "code": "DISC-02",
+      "code": "Web & Systems",
       "label": { "id": "Sistem Digital & Web", "en": "Digital Systems & Web" },
       "detail": {
         "id": "Organisasi komputer, gerbang logika, jaringan biner, serta pengembangan antarmuka web modern.",
@@ -35,7 +35,7 @@
       }
     },
     {
-      "code": "DISC-03",
+      "code": "Motion",
       "label": { "id": "Motion & Anime Edit (AMV)", "en": "Motion & Anime Edits (AMV)" },
       "detail": {
         "id": "Suntingan ritmis After Effects, transisi sinkronisasi audio, dan demo aplikasi di YouTube, Instagram, serta TikTok.",
@@ -43,7 +43,7 @@
       }
     },
     {
-      "code": "DISC-04",
+      "code": "Writing",
       "label": { "id": "Fiksi Fantasi & Catatan Teknis", "en": "Fantasy Fiction & Technical Notes" },
       "detail": {
         "id": "Novel dan terjemahan bahasa Inggris di Wattpad (L1levy) serta arsip artikel teknis di Blogger.",
@@ -54,7 +54,7 @@
   "channels": [
     {
       "id": "github",
-      "code": "CH-01",
+      "code": "GitHub",
       "name": "GitHub",
       "handle": "kramli436-tech",
       "role": { "id": "Kode Sumber & File Unduhan Rilis", "en": "Source Code & Direct Release Downloads" },
@@ -62,7 +62,7 @@
     },
     {
       "id": "youtube",
-      "code": "CH-02",
+      "code": "YouTube",
       "name": "YouTube",
       "handle": "@ramli_rpl",
       "role": { "id": "Demo Aplikasi, Materi RPL & Edit Video", "en": "App Demos, RPL Coursework & Video Edits" },
@@ -70,7 +70,7 @@
     },
     {
       "id": "blogger",
-      "code": "CH-03",
+      "code": "Blogger",
       "name": "Blogger",
       "handle": "muhamadramlikw.blogspot.com",
       "role": { "id": "Artikel Sistem Digital & Organisasi Komputer", "en": "Digital Systems & Computer Organization Articles" },
@@ -78,7 +78,7 @@
     },
     {
       "id": "wattpad",
-      "code": "CH-04",
+      "code": "Wattpad",
       "name": "Wattpad",
       "handle": "L1levy",
       "role": { "id": "Novel Fantasi & Terjemahan Inggris", "en": "Fantasy Novels & English Translations" },
@@ -86,7 +86,7 @@
     },
     {
       "id": "instagram",
-      "code": "CH-05",
+      "code": "Instagram",
       "name": "Instagram",
       "handle": "@lilevy_ae",
       "role": { "id": "Anime Edit & Motion After Effects", "en": "Anime Edits & After Effects Motion" },
@@ -94,7 +94,7 @@
     },
     {
       "id": "tiktok",
-      "code": "CH-06",
+      "code": "TikTok",
       "name": "TikTok",
       "handle": "lilevy.amv",
       "role": { "id": "Klip Pendek AMV & Pembaruan Cepat", "en": "Short AMV Clips & Quick Updates" },
@@ -102,7 +102,7 @@
     },
     {
       "id": "facebook",
-      "code": "CH-07",
+      "code": "Facebook",
       "name": "Facebook",
       "handle": "Muhamad Ramli",
       "role": { "id": "Pembaruan Publik & Komunitas", "en": "Public Updates & Community Relay" },

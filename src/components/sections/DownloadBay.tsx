@@ -63,7 +63,7 @@ export function DownloadBay({ repos }: DownloadBayProps) {
         <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-12">
           <div className="lg:col-span-4">
             <p className="font-mono-tech mb-3 text-[11px] font-semibold tracking-[0.16em] text-(--fg-muted)">
-              {t.downloads.selectorLabel} ({String(repos.length).padStart(2, "0")})
+              {t.downloads.selectorLabel} ({repos.length})
             </p>
             <div
               role="tablist"
@@ -95,20 +95,17 @@ export function DownloadBay({ repos }: DownloadBayProps) {
                       <motion.span
                         layoutId={prefersReduced ? undefined : "repo-active-card"}
                         transition={{ type: "spring", stiffness: 400, damping: 32 }}
-                        className="absolute inset-0 rounded-[15px] bg-(--accent-indigo)"
+                        className="absolute inset-0 rounded-[15px] bg-linear-to-r from-[#f6f9ff] via-[#dce8ff] to-[#d6cbff] shadow-[0_0_24px_-6px_rgba(126,200,255,0.75)]"
                       />
                     )}
                     <div className="relative z-10 min-w-0">
                       <div className="flex flex-wrap items-center gap-1.5 font-mono-tech text-[10px]">
-                        <span className={selected ? "opacity-80" : "text-(--accent-teal)"}>
-                          {repo.code}
-                        </span>
                         {repo.isPrimary ? (
                           <span
                             className={`rounded-full px-2 py-0.5 text-[9px] font-bold ${
                               selected
                                 ? "bg-[#080c1f] text-[#eef3ff]"
-                                : "bg-[#231d47] text-[#c9b5ff]"
+                                : "border border-[#d0bdff]/35 bg-[#d0bdff]/12 text-[#e2d4ff]"
                             }`}
                           >
                             {t.downloads.primaryBadge}
@@ -118,7 +115,7 @@ export function DownloadBay({ repos }: DownloadBayProps) {
                             className={`rounded-full px-2 py-0.5 text-[9px] font-bold ${
                               selected
                                 ? "bg-[#080c1f]/15 text-[#080c1f]"
-                                : "bg-[#14284a] text-[#7ec8ff]"
+                                : "border border-[#7ec8ff]/35 bg-[#7ec8ff]/12 text-[#7ec8ff]"
                             }`}
                           >
                             {t.downloads.pinnedBadge}
@@ -128,7 +125,7 @@ export function DownloadBay({ repos }: DownloadBayProps) {
                             className={`rounded-full px-2 py-0.5 text-[9px] font-bold ${
                               selected
                                 ? "bg-[#080c1f]/15 text-[#080c1f]"
-                                : "bg-white/10 text-[#a6b5d9]"
+                                : "border border-white/25 bg-white/6 text-[#c8d8f8]"
                             }`}
                           >
                             {t.downloads.starredBadge}
@@ -143,7 +140,7 @@ export function DownloadBay({ repos }: DownloadBayProps) {
                       className={`font-mono-tech relative z-10 shrink-0 rounded-full border px-2.5 py-0.5 text-[10px] font-bold ${
                         selected
                           ? "border-current opacity-85"
-                          : "border-(--border-subtle) bg-[#172045] text-(--fg-body)"
+                          : "border-(--border-subtle) bg-transparent text-(--fg-body)"
                       }`}
                     >
                       {badge}
@@ -163,7 +160,7 @@ export function DownloadBay({ repos }: DownloadBayProps) {
               initial={prefersReduced ? { opacity: 1 } : { opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
-              className="astral-glass-line overflow-hidden rounded-3xl lg:col-span-8"
+              className="astral-glass-line hud-frame hud-scan-line overflow-hidden rounded-2xl lg:col-span-8"
             >
               {activeRepo.isPrimary && (
                 <div aria-hidden="true" className="astral-accent-line h-0.5 w-full" />
@@ -174,12 +171,12 @@ export function DownloadBay({ repos }: DownloadBayProps) {
                   <div className="min-w-0 flex-1">
                     <div className="flex flex-wrap items-center gap-2 font-mono-tech text-[11px]">
                       {activeRepo.isPrimary && (
-                        <span className="rounded-full bg-[#231d47] px-2.5 py-0.5 font-bold text-[#c9b5ff]">
+                        <span className="rounded-full border border-[#d0bdff]/45 bg-transparent px-2.5 py-0.5 font-bold text-[#e2d4ff]">
                           {t.downloads.primaryBadge}
                         </span>
                       )}
                       {activeRepo.isPinned && !activeRepo.isPrimary && (
-                        <span className="rounded-full bg-[#14284a] px-2.5 py-0.5 font-bold text-[#7ec8ff]">
+                        <span className="rounded-full border border-[#7ec8ff]/45 bg-transparent px-2.5 py-0.5 font-bold text-[#7ec8ff]">
                           {t.downloads.pinnedBadge}
                         </span>
                       )}
@@ -228,13 +225,7 @@ export function DownloadBay({ repos }: DownloadBayProps) {
                 </div>
 
                 {activeRepo.previewImage && (
-                  <div
-                    className="mt-5 overflow-hidden rounded-2xl border border-(--border-subtle) p-2.5"
-                    style={{
-                      background:
-                        "radial-gradient(circle at 50% 45%, rgba(126,200,255,0.14) 0%, rgba(13,18,42,0.92) 55%, #060814 100%)"
-                    }}
-                  >
+                  <div className="mt-5 overflow-hidden rounded-2xl border border-[#7ec8ff]/22 bg-white/4 p-2.5">
                     <img
                       src={activeRepo.previewImage}
                       alt={`${activeRepo.name} preview`}
@@ -272,7 +263,7 @@ export function DownloadBay({ repos }: DownloadBayProps) {
                       {latestRelease.assets.map((asset) => (
                         <div
                           key={asset.name}
-                          className="flex flex-col justify-between gap-3 rounded-2xl border border-white/18 bg-white/6 p-4 sm:flex-row sm:items-center"
+                          className="flex flex-col justify-between gap-3 rounded-2xl border border-white/18 bg-white/4 p-4 sm:flex-row sm:items-center"
                         >
                           <div className="min-w-0">
                             <p className="font-mono-tech truncate text-sm font-bold text-(--fg-primary)">
@@ -298,7 +289,7 @@ export function DownloadBay({ repos }: DownloadBayProps) {
                     </div>
 
                     {latestRelease.body && (
-                      <div className="rounded-2xl border border-white/15 bg-white/5 p-4">
+                      <div className="rounded-2xl border border-white/16 bg-white/4 p-4">
                         <p className="font-mono-tech text-[11px] font-bold tracking-[0.14em] text-(--accent-teal)">
                           {t.downloads.releaseNotes}
                         </p>
@@ -309,7 +300,7 @@ export function DownloadBay({ repos }: DownloadBayProps) {
                     )}
                   </div>
                 ) : (
-                  <div className="mt-6 rounded-2xl border border-dashed border-(--border-strong) bg-[#0a0f24]/75 p-5">
+                  <div className="mt-6 rounded-2xl border border-dashed border-(--border-strong) bg-white/4 p-5">
                     <h4 className="font-display text-base font-bold text-(--fg-primary)">
                       {t.downloads.noBinaryTitle}
                     </h4>

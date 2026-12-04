@@ -1,8 +1,8 @@
 # Lilevy Portfolio (Muhamad Ramli Kusuma Wardhana)
 
 Next.js App Router portfolio in the Astral Singularity theme with:
-- Live wallpaper background (`1280x720@30fps` desktop + lightweight `960x540@24fps` Android/mobile stream)
-- Background music player with Web Audio API FFT analyser and circular wave beat spectrum anchored to the black hole
+- Seamless-loop adaptive live wallpaper background (`2560x1440@30fps` 2K QHD desktop, `1920x1080@30fps` Full HD tablet/flagship, `1280x720@30fps` mobile/Android stream)
+- Spatial-remastered 48 kHz background music (`192 kbps`, zero-clipping `-14 LUFS`) with low-CPU Web Audio binaural early-reflection crossfeed, Mid-Side stereo widening, playback latency buffering, dynamics limiting, and circular wave beat spectrum anchored to the black hole
 - Translucent refractive text surfaces with high-contrast silver typography
 - Flagship showcase for `Lilevy_Comics` alongside pinned and starred repositories from `kramli436-tech`
 - Real-time multi-source sync for GitHub, Blogger, YouTube, Wattpad, and optional Instagram/TikTok/Facebook feeds

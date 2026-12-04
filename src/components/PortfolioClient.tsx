@@ -7,6 +7,7 @@ import { useUiAudio } from "@/lib/audio";
 import { TopNav } from "./layout/TopNav";
 import { GfxFloatDock } from "./layout/GfxFloatDock";
 import { LiveWallpaperBg } from "./motion/LiveWallpaperBg";
+import { SmoothScroll } from "./motion/SmoothScroll";
 import { TacticalShutter } from "./motion/TacticalShutter";
 import {
   CursorReticle,
@@ -27,7 +28,7 @@ interface PortfolioClientProps {
 }
 
 const SECTION_IDS = ["top", "information", "downloads", "works", "about", "channels"];
-const AUTO_SYNC_SECONDS = 45;
+const AUTO_SYNC_MS = 45000;
 
 export function PortfolioClient({ initialData }: PortfolioClientProps) {
   const { t } = useLanguage();
@@ -35,39 +36,73 @@ export function PortfolioClient({ initialData }: PortfolioClientProps) {
   const [data, setData] = useState<PortfolioFeedPayload>(initialData);
   const [activeSection, setActiveSection] = useState("top");
   const [jumpKey, setJumpKey] = useState(0);
-  const [wallpaperPaused, setWallpaperPaused] = useState(false);
-  const [cinemaPeek, setCinemaPeek] = useState(false);
   const [isRefreshing, setIsRefreshing] = useState(false);
   const [refreshError, setRefreshError] = useState<string | null>(null);
-  const [nextSyncIn, setNextSyncIn] = useState(AUTO_SYNC_SECONDS);
   const [activeBriefing, setActiveBriefing] = useState<UnifiedInfoEntry | null>(null);
   const [activeVideo, setActiveVideo] = useState<ActiveVideoState | null>(null);
   const syncingRef = useRef(false);
 
   useEffect(() => {
-    const elements = SECTION_IDS.map((id) => document.getElementById(id)).filter(
-      (el): el is HTMLElement => el !== null
-    );
-    if (elements.length === 0) return;
+    let rafId = 0;
+    let cachedOffsets: Array<{ id: string; top: number }> = [];
+    let cachedMaxScroll = 0;
+    let lastActive = "top";
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visible = entries
-          .filter((e) => e.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
-        if (visible[0]?.target.id) {
-          setActiveSection(visible[0].target.id);
+    const measure = () => {
+      const doc = document.documentElement;
+      cachedMaxScroll = Math.max(0, doc.scrollHeight - window.innerHeight);
+      cachedOffsets = SECTION_IDS.map((id) => {
+        const el = document.getElementById(id);
+        return el ? { id, top: el.offsetTop } : null;
+      }).filter((x): x is { id: string; top: number } => x !== null);
+    };
+
+    const syncActiveSection = () => {
+      rafId = 0;
+      const y = window.scrollY;
+      let current = SECTION_IDS[0];
+      if (cachedMaxScroll > 0 && y >= cachedMaxScroll - 48) {
+        current = "channels";
+      } else {
+        const triggerY = y + Math.min(260, window.innerHeight * 0.34);
+        for (const sec of cachedOffsets) {
+          if (sec.top <= triggerY) {
+            current = sec.id;
+          }
         }
-      },
-      { rootMargin: "-25% 0px -55% 0px", threshold: [0.1, 0.35, 0.6] }
-    );
+      }
+      if (current !== lastActive) {
+        lastActive = current;
+        setActiveSection(current);
+      }
+    };
 
-    elements.forEach((el) => observer.observe(el));
-    return () => observer.disconnect();
+    const scheduleSync = () => {
+      if (!rafId) {
+        rafId = window.requestAnimationFrame(syncActiveSection);
+      }
+    };
+
+    const onResize = () => {
+      measure();
+      scheduleSync();
+    };
+
+    measure();
+    syncActiveSection();
+    const ro = new ResizeObserver(onResize);
+    ro.observe(document.body);
+    window.addEventListener("scroll", scheduleSync, { passive: true });
+    window.addEventListener("resize", onResize, { passive: true });
+    return () => {
+      if (rafId) window.cancelAnimationFrame(rafId);
+      ro.disconnect();
+      window.removeEventListener("scroll", scheduleSync);
+      window.removeEventListener("resize", onResize);
+    };
   }, []);
 
   const triggerSectionJump = useCallback(() => {
-    setCinemaPeek(false);
     setJumpKey((k) => k + 1);
   }, []);
 
@@ -83,7 +118,6 @@ export function PortfolioClient({ initialData }: PortfolioClientProps) {
       }
       const next = (await res.json()) as PortfolioFeedPayload;
       setData(next);
-      setNextSyncIn(AUTO_SYNC_SECONDS);
     } catch (err) {
       if (!silent) {
         setRefreshError(err instanceof Error ? err.message : "Sync failed");
@@ -94,28 +128,26 @@ export function PortfolioClient({ initialData }: PortfolioClientProps) {
     }
   }, []);
 
-  // Real-time auto-polling every 45s while visible + instant sync on tab return.
+  // Silent background auto-sync every 45s while visible + instant sync on tab return.
   useEffect(() => {
-    const tick = window.setInterval(() => {
-      if (document.hidden) return;
-      setNextSyncIn((prev) => {
-        if (prev <= 1) {
-          void handleRefresh(true);
-          return AUTO_SYNC_SECONDS;
-        }
-        return prev - 1;
-      });
-    }, 1000);
+    const timer = window.setInterval(() => {
+      if (!document.hidden) {
+        void handleRefresh(true);
+      }
+    }, AUTO_SYNC_MS);
 
     const onVisibility = () => {
-      if (!document.hidden) {
+      if (document.hidden) {
+        document.documentElement.dataset.docHidden = "true";
+      } else {
+        delete document.documentElement.dataset.docHidden;
         void handleRefresh(true);
       }
     };
 
     document.addEventListener("visibilitychange", onVisibility);
     return () => {
-      window.clearInterval(tick);
+      window.clearInterval(timer);
       document.removeEventListener("visibilitychange", onVisibility);
     };
   }, [handleRefresh]);
@@ -138,7 +170,8 @@ export function PortfolioClient({ initialData }: PortfolioClientProps) {
         {t.skipToContent}
       </a>
 
-      <LiveWallpaperBg paused={wallpaperPaused} cinemaPeek={cinemaPeek} />
+      <LiveWallpaperBg paused={false} cinemaPeek={false} />
+      <SmoothScroll />
       <CursorReticle />
       <ScrollProgressBar />
       <SectionJumpSweep triggerKey={jumpKey} />
@@ -149,20 +182,10 @@ export function PortfolioClient({ initialData }: PortfolioClientProps) {
         <GfxFloatDock activeSection={activeSection} onSectionJump={triggerSectionJump} />
 
         <main id="main-content">
-          <HeroStage
-            repos={data.repos}
-            syncStatus={data.syncStatus}
-            wallpaperPaused={wallpaperPaused}
-            cinemaPeek={cinemaPeek}
-            onToggleWallpaper={() => setWallpaperPaused((p) => !p)}
-            onToggleCinema={() => setCinemaPeek((c) => !c)}
-            onSectionJump={triggerSectionJump}
-          />
+          <HeroStage repos={data.repos} onSectionJump={triggerSectionJump} />
 
           <InformationFeed
             entries={data.informationEntries}
-            syncStatus={data.syncStatus}
-            nextSyncIn={nextSyncIn}
             isRefreshing={isRefreshing}
             refreshError={refreshError}
             onRefresh={() => void handleRefresh(false)}

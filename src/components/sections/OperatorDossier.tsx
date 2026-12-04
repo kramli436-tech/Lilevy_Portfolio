@@ -29,7 +29,7 @@ export function OperatorDossier() {
               <KineticSplitText text={t.about.heading} />
             </h2>
 
-            <div className="liquid-glass relative mt-6 overflow-hidden rounded-3xl p-5">
+            <div className="liquid-glass hud-frame hud-scan-line relative mt-6 overflow-hidden rounded-2xl p-5">
               <div className="flex items-center gap-4">
                 <div className="relative flex h-24 w-24 shrink-0 items-center justify-center">
                   <svg
@@ -41,7 +41,7 @@ export function OperatorDossier() {
                     <circle cx="50" cy="50" r="48" stroke="var(--orbital-stroke)" strokeWidth="1.4" />
                   </svg>
                   <img
-                    src={profileData.avatars.primary}
+                    src={`${profileData.avatars.primary}&s=168`}
                     alt={profileData.fullName}
                     width={84}
                     height={84}
@@ -86,14 +86,14 @@ export function OperatorDossier() {
 
           <div className="flex flex-col justify-between gap-6 lg:col-span-8">
             <RevealBlock delay={0.08}>
-              <div className="liquid-glass rounded-3xl p-6">
+              <div className="liquid-glass hud-frame rounded-2xl p-6">
                 <span className="font-editorial text-lg font-bold italic text-(--accent-blush)">
-                  {t.about.roleLabel} / {profileData.callsign}
+                  {profileData.callsign}
                 </span>
                 <p className="mt-2.5 text-base leading-relaxed text-(--fg-body) sm:text-lg">
                   {profileData.bio[locale]}
                 </p>
-                <p className="mt-4 rounded-xl bg-(--bg-elevated) px-4 py-3 text-sm text-(--fg-muted)">
+                <p className="mt-4 rounded-xl border border-(--border-subtle) bg-white/4 px-4 py-3 text-sm text-(--fg-muted)">
                   {t.about.directContactHint}
                 </p>
               </div>

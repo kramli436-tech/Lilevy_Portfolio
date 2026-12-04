@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  distDir: process.env.NEXT_DIST_DIR || ".next",
   webpack: (config) => {
     // Prevents EINVAL readlink failures when the project resides inside Windows OneDrive.
     config.resolve.symlinks = false;

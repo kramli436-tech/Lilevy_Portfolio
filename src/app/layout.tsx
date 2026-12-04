@@ -47,9 +47,9 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Lilevy // Muhamad Ramli Kusuma Wardhana | Portfolio & Lilevy Comics",
+  title: "Lilevy · Muhamad Ramli Kusuma Wardhana | Portfolio & Lilevy Comics",
   description:
-    "Portofolio Astral Muhamad Ramli Kusuma Wardhana (Lilevy): proyek utama Lilevy Comics, rilis GitHub pilihan, sinkronisasi real-time Blogger, YouTube @ramli_rpl, Wattpad L1levy, dan AMV After Effects."
+    "Portofolio Astral Muhamad Ramli Kusuma Wardhana (Lilevy): proyek utama Lilevy Comics, rilis GitHub pilihan, arsip Blogger, YouTube @ramli_rpl, Wattpad L1levy, dan AMV After Effects."
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

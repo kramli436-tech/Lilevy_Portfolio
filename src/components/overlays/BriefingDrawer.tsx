@@ -81,7 +81,7 @@ export function BriefingDrawer({
             animate={{ x: 0 }}
             exit={{ x: "100%" }}
             transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
-            className="relative z-10 flex h-full w-full max-w-2xl flex-col border-l border-(--border-subtle) bg-[#0d122a] text-(--fg-body) shadow-2xl"
+            className="relative z-10 flex h-full w-full max-w-2xl flex-col border-l border-white/22 bg-[#080d1e]/18 text-(--fg-body) shadow-2xl backdrop-blur-sm"
           >
             <div className="flex items-center justify-between border-b border-(--border-subtle) px-5 py-4 sm:px-6">
               <div className="flex flex-wrap items-center gap-2">
@@ -116,14 +116,29 @@ export function BriefingDrawer({
               </h2>
 
               {entry.thumbnail && (
-                <div className="mt-5 overflow-hidden rounded-2xl border border-(--border-subtle) bg-(--bg-elevated)">
-                  <img
-                    src={entry.thumbnail}
-                    alt={resolvedTitle}
-                    width={960}
-                    height={540}
-                    className="aspect-video w-full object-cover"
-                  />
+                <div className="mt-5 overflow-hidden rounded-2xl border border-(--border-subtle) bg-white/4">
+                  {entry.youtubeId &&
+                  /#shorts?\b/i.test(`${resolvedTitle} ${resolvedSummary}`) ? (
+                    <div className="flex aspect-video w-full items-center justify-center bg-[radial-gradient(circle_at_center,rgba(126,200,255,0.14),transparent_72%)] p-2.5">
+                      <div className="aspect-9/16 h-full overflow-hidden rounded-xl border border-white/25 shadow-lg">
+                        <img
+                          src={entry.thumbnail}
+                          alt={resolvedTitle}
+                          width={360}
+                          height={640}
+                          className="h-full w-full scale-[1.35] object-cover object-center"
+                        />
+                      </div>
+                    </div>
+                  ) : (
+                    <img
+                      src={entry.thumbnail}
+                      alt={resolvedTitle}
+                      width={960}
+                      height={540}
+                      className="aspect-video w-full scale-[1.03] object-cover"
+                    />
+                  )}
                 </div>
               )}
 
@@ -141,7 +156,7 @@ export function BriefingDrawer({
               </div>
             </div>
 
-            <div className="flex flex-wrap items-center justify-between gap-3 border-t border-(--border-subtle) bg-(--bg-elevated) px-5 py-4 sm:px-6">
+            <div className="flex flex-wrap items-center justify-between gap-3 border-t border-(--border-subtle) bg-transparent px-5 py-4 sm:px-6">
               <span className="font-mono-tech text-xs text-(--fg-muted)">
                 {t.overlays.pressEscHint}
               </span>

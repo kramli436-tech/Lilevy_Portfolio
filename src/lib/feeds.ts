@@ -44,12 +44,14 @@ function buildUnifiedEntries(
       url: latest?.htmlUrl || repo.htmlUrl,
       thumbnail: repo.previewImage,
       metaTag: repo.isPrimary
-        ? `PRIMARY // ${latest ? latest.tag : "REPO"}`
+        ? latest
+          ? `Proyek Utama · ${latest.tag}`
+          : "Proyek Utama"
         : latest
-          ? `RELEASE ${latest.tag}`
+          ? `Rilis ${latest.tag}`
           : repo.isPinned
-            ? "PINNED REPO"
-            : "STARRED REPO",
+            ? "Pinned"
+            : "Starred",
       downloadUrl: primaryAsset?.downloadUrl || repo.sourceZipUrl,
       downloadLabel: primaryAsset
         ? `${primaryAsset.name} (${primaryAsset.sizeLabel})`

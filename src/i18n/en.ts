@@ -23,37 +23,37 @@ export const dictEn: Dictionary = {
     skip: "SKIP INTRO"
   },
   hero: {
-    regCode: "01 // LILEVY ARCHIVE",
-    eyebrowLine: "REALTIME FEED & FLAGSHIP RELEASE",
-    greetingLead: "Creative archive & builds",
+    regCode: "Portfolio",
+    eyebrowLine: "CREATOR WORKS & FLAGSHIP RELEASE",
+    greetingLead: "",
     titlePrimary: "Muhamad Ramli",
     titleSecondary: "Lilevy Studio",
     subtitle:
       "Creator of Lilevy Comics and Android/Windows apps built from scratch, technical systems notes, After Effects anime edits, and fantasy fiction in one Astral hub.",
     ctaDownloads: "Download Lilevy Comics",
-    ctaInformation: "Realtime Feed",
+    ctaInformation: "View Information",
     orbitPause: "Pause live wallpaper",
     orbitPlay: "Play live wallpaper",
     cinemaEnter: "Cinema View",
     cinemaExit: "Show UI",
     wallpaperActive: "LIVE",
     wallpaperPaused: "PAUSED",
-    primaryProjectTag: "FLAGSHIP PROJECT // ANDROID",
+    primaryProjectTag: "Flagship · Android",
     quickDownload: "Download APK",
     tickerPause: "Pause status ticker",
     tickerPlay: "Resume status ticker",
     tickerItems: [
       "FLAGSHIP PROJECT: LILEVY_COMICS (AD-FREE ANDROID APK)",
-      "REALTIME SYNC: PINNED & STARRED GITHUB (kramli436-tech)",
-      "REALTIME FEED: BLOGGER (muhamadramlikw.blogspot.com)",
-      "REALTIME RSS: YOUTUBE (@ramli_rpl) + WATTPAD (L1levy)",
+      "CURATED GITHUB: PINNED & STARRED (kramli436-tech)",
+      "BLOGGER ARTICLES (muhamadramlikw.blogspot.com)",
+      "YOUTUBE (@ramli_rpl) + WATTPAD (L1levy)",
       "SOCIAL CHANNELS: INSTAGRAM (@lilevy_ae) / TIKTOK / FACEBOOK"
     ]
   },
   information: {
-    index: "02 // REALTIME STREAM",
+    index: "Information",
     heading: "Information & Post Log",
-    lead: "Automatically synced Blogger articles, curated GitHub releases, YouTube videos, live Wattpad works, and social channels in one clean stream.",
+    lead: "All Blogger articles, curated GitHub releases, YouTube videos, Wattpad works, and social channels in one clean stream.",
     tabs: {
       all: "ALL",
       github: "GITHUB",
@@ -70,18 +70,18 @@ export const dictEn: Dictionary = {
     syncRelay: "RELAY",
     autoSyncPrefix: "Auto-sync",
     lastSyncedLabel: "Last synced",
-    refreshButton: "Sync Now",
-    refreshing: "Syncing...",
+    refreshButton: "Refresh",
+    refreshing: "Refreshing...",
     syncErrorTitle: "Live refresh failed",
     syncErrorBody: "Showing the latest stored snapshot. Retry syncing or open the original source directly.",
     retryButton: "Retry",
     emptyTitle: "No entries in this category yet",
     emptyBody: "Switch to another source tab or view all entries to browse the complete log.",
     resetFilter: "Show All",
-    loadingText: "Syncing real-time updates across channels..."
+    loadingText: "Loading updates across channels..."
   },
   downloads: {
-    index: "03 // FEATURED RELEASES",
+    index: "Downloads",
     heading: "Flagship Project & GitHub Releases",
     lead: "Highlighting flagship project Lilevy_Comics alongside pinned and starred repositories from kramli436-tech.",
     selectorLabel: "CURATED REPOSITORIES (PINNED / STAR)",
@@ -105,15 +105,15 @@ export const dictEn: Dictionary = {
     noDescription: "Curated open source repository and build by Lilevy."
   },
   works: {
-    index: "04 // CREATIVE GALLERY",
+    index: "Works",
     heading: "Video, AMV & Literature Archive",
     lead: "Latest YouTube uploads, After Effects anime edit highlights, live-synced Wattpad fiction, and the full Blogger archive.",
-    videoBandTitle: "YOUTUBE VIDEO DECK & AMV HIGHLIGHTS",
+    videoBandTitle: "YouTube Videos & AMV Highlights",
     watchInLightbox: "Play in Lightbox",
     openYoutube: "YouTube Channel",
     openSocial: "Open Profile",
-    literatureBandTitle: "WATTPAD FICTION (L1LEVY)",
-    bloggerBandTitle: "ALL BLOGGER ARTICLES",
+    literatureBandTitle: "Wattpad Fiction",
+    bloggerBandTitle: "Blogger Articles",
     readOnWattpad: "Read on Wattpad",
     readSummary: "Read",
     openBlogger: "Open Blog",
@@ -122,7 +122,7 @@ export const dictEn: Dictionary = {
     wattpadParts: "Parts"
   },
   about: {
-    index: "05 // CREATOR DOSSIER",
+    index: "Profile",
     heading: "Creator Profile",
     roleLabel: "IDENTITY",
     affiliationLabel: "ACADEMIC AFFILIATION",
@@ -131,12 +131,12 @@ export const dictEn: Dictionary = {
     directContactHint: "All source repositories, technical writings, and motion works are published openly across the 7 official channels below."
   },
   channels: {
-    index: "06 // CHANNEL RELAY",
+    index: "Official Channels",
     heading: "7 Official Channels",
     lead: "Direct access to every news feed, GitHub download repository, video channel, fiction catalog, and social profile.",
     visitChannel: "Visit",
     backToTop: "Back to Top",
-    footerNote: "Crafted in the Astral GFX theme with Next.js App Router and real-time sync from Muhamad Ramli Kusuma Wardhana (Lilevy) official channels."
+    footerNote: "Crafted in the Astral GFX theme with Next.js App Router from Muhamad Ramli Kusuma Wardhana (Lilevy) official channels."
   },
   overlays: {
     closeDrawer: "Close detail drawer",

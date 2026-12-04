@@ -1,7 +1,7 @@
 [
   {
     "id": "ig-lilevy-ae",
-    "code": "AMV-01",
+    "code": "Instagram",
     "platform": "instagram",
     "handle": "@lilevy_ae",
     "title": {
@@ -19,7 +19,7 @@
   },
   {
     "id": "tt-lilevy-amv",
-    "code": "AMV-02",
+    "code": "TikTok",
     "platform": "tiktok",
     "handle": "lilevy.amv",
     "title": {

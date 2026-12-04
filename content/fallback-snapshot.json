@@ -3,7 +3,7 @@
   "repos": [
     {
       "name": "AndroidMirror",
-      "code": "PRJ-01",
+      "code": "GitHub",
       "htmlUrl": "https://github.com/kramli436-tech/AndroidMirror",
       "description": "Aplikasi mirroring Android ke laptop Windows (video UHD + audio + kontrol keyboard & mouse + OBS Studio) yang dibangun 100% dari nol, tanpa root dan tanpa install APK di HP.",
       "language": "C++ / Windows",
@@ -35,7 +35,7 @@
     },
     {
       "name": "Lilevy_Comics",
-      "code": "PRJ-02",
+      "code": "Utama",
       "htmlUrl": "https://github.com/kramli436-tech/Lilevy_Comics",
       "description": "Lilevy Comics (com.lilevy.comics) adalah aplikasi pembaca komik Android (Manga, Manhwa, dan Manhua) berbasis Kotlin dan Jetpack Compose dengan antarmuka editorial yang bersih, cepat, mendukung pembacaan offline, serta 100% bebas iklan dan pop-up.",
       "language": "Kotlin / Jetpack Compose",
@@ -67,7 +67,7 @@
     },
     {
       "name": "Chess-Assistant-Auto-Move-Tool",
-      "code": "PRJ-03",
+      "code": "GitHub",
       "htmlUrl": "https://github.com/kramli436-tech/Chess-Assistant-Auto-Move-Tool",
       "description": "A fully offline chess position evaluator and autoplayer for Windows. Uses ONNX for 2D board detection and Stockfish 19 for instant best-move analysis.",
       "language": "Python",
@@ -99,7 +99,7 @@
     },
     {
       "name": "Sistemdigital",
-      "code": "PRJ-04",
+      "code": "GitHub",
       "htmlUrl": "https://github.com/kramli436-tech/Sistemdigital",
       "description": "Repositori materi dan simulasi web Sistem Digital.",
       "language": "HTML",
@@ -114,7 +114,7 @@
     },
     {
       "name": "Orkomsistemdigital",
-      "code": "PRJ-05",
+      "code": "GitHub",
       "htmlUrl": "https://github.com/kramli436-tech/Orkomsistemdigital",
       "description": "Implementasi Python dan diagram konversi bilangan untuk Organisasi Komputer dan Sistem Digital.",
       "language": "Python",
@@ -129,7 +129,7 @@
     },
     {
       "name": "Lilevy_Games",
-      "code": "PRJ-06",
+      "code": "GitHub",
       "htmlUrl": "https://github.com/kramli436-tech/Lilevy_Games",
       "description": "Eksperimen proyek web interaktif Lilevy Games yang dipublikasikan langsung di Vercel.",
       "language": "JavaScript",

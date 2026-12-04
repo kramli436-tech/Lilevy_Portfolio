@@ -21,37 +21,37 @@ export const dictId = {
     skip: "LEWATI INTRO"
   },
   hero: {
-    regCode: "01 // LILEVY ARCHIVE",
-    eyebrowLine: "REALTIME FEED & PROYEK UTAMA",
-    greetingLead: "Ruang karya & rilis",
+    regCode: "Portofolio",
+    eyebrowLine: "PORTAL KARYA & PROYEK UTAMA",
+    greetingLead: "",
     titlePrimary: "Muhamad Ramli",
     titleSecondary: "Lilevy Studio",
     subtitle:
       "Pengembangan Lilevy Comics dan aplikasi Android/Windows dari nol, catatan sistem digital, suntingan anime After Effects, serta karya fiksi dalam satu portal Astral.",
     ctaDownloads: "Unduh Lilevy Comics",
-    ctaInformation: "Feed Realtime",
+    ctaInformation: "Lihat Informasi",
     orbitPause: "Jeda wallpaper hidup",
     orbitPlay: "Putar wallpaper hidup",
     cinemaEnter: "Mode Wallpaper",
     cinemaExit: "Tampilkan UI",
     wallpaperActive: "LIVE",
     wallpaperPaused: "JEDA",
-    primaryProjectTag: "PROYEK UTAMA // ANDROID",
+    primaryProjectTag: "Proyek Utama · Android",
     quickDownload: "Unduh APK",
     tickerPause: "Jeda pita status",
     tickerPlay: "Jalankan pita status",
     tickerItems: [
       "PROYEK UTAMA: LILEVY_COMICS (ANDROID APK BEBAS IKLAN)",
-      "REALTIME SYNC: GITHUB PINNED & STARRED (kramli436-tech)",
-      "REALTIME FEED: BLOGGER (muhamadramlikw.blogspot.com)",
-      "REALTIME RSS: YOUTUBE (@ramli_rpl) + WATTPAD (L1levy)",
+      "GITHUB PILIHAN: PINNED & STARRED (kramli436-tech)",
+      "ARTIKEL BLOGGER (muhamadramlikw.blogspot.com)",
+      "YOUTUBE (@ramli_rpl) + WATTPAD (L1levy)",
       "KANAL SOSIAL: INSTAGRAM (@lilevy_ae) / TIKTOK / FACEBOOK"
     ]
   },
   information: {
-    index: "02 // REALTIME STREAM",
+    index: "Informasi",
     heading: "Log Informasi & Postingan",
-    lead: "Pembaruan otomatis dari Blogger, rilis repositori pilihan GitHub, YouTube, Wattpad, dan kanal sosial dalam satu linimasa bersih.",
+    lead: "Seluruh artikel Blogger, rilis repositori pilihan GitHub, video YouTube, karya Wattpad, dan kanal sosial dalam satu linimasa bersih.",
     tabs: {
       all: "SEMUA",
       github: "GITHUB",
@@ -68,18 +68,18 @@ export const dictId = {
     syncRelay: "RELAY",
     autoSyncPrefix: "Auto-sync",
     lastSyncedLabel: "Terakhir sinkron",
-    refreshButton: "Sync Sekarang",
-    refreshing: "Menyinkronkan...",
+    refreshButton: "Segarkan",
+    refreshing: "Menyegarkan...",
     syncErrorTitle: "Gagal menyegarkan data langsung",
     syncErrorBody: "Menampilkan arsip tersimpan terakhir. Coba sinkronisasi ulang atau buka sumber secara langsung.",
     retryButton: "Coba Lagi",
     emptyTitle: "Belum ada entri di kategori ini",
     emptyBody: "Pilih kategori lain atau tampilkan semua sumber untuk melihat seluruh catatan.",
     resetFilter: "Tampilkan Semua",
-    loadingText: "Menyinkronkan pembaruan real-time dari seluruh kanal..."
+    loadingText: "Memuat pembaruan dari seluruh kanal..."
   },
   downloads: {
-    index: "03 // FEATURED RELEASES",
+    index: "Unduhan",
     heading: "Proyek Utama & Rilis GitHub",
     lead: "Menampilkan proyek utama Lilevy_Comics beserta repositori yang disematkan (pinned) dan berbintang (starred) dari kramli436-tech.",
     selectorLabel: "REPOSITORI PILIHAN (PINNED / STAR)",
@@ -103,15 +103,15 @@ export const dictId = {
     noDescription: "Repositori pilihan dan dokumentasi teknis oleh Lilevy."
   },
   works: {
-    index: "04 // CREATIVE GALLERY",
+    index: "Arsip Karya",
     heading: "Video, AMV & Arsip Literatur",
     lead: "Video YouTube terbaru, sorotan suntingan After Effects, novel Wattpad yang tersinkron langsung, dan arsip lengkap Blogger.",
-    videoBandTitle: "DEK VIDEO YOUTUBE & SOROTAN AMV",
+    videoBandTitle: "Video YouTube & Sorotan AMV",
     watchInLightbox: "Putar di Lightbox",
     openYoutube: "Kanal YouTube",
     openSocial: "Buka Profil",
-    literatureBandTitle: "FIKSI WATTPAD (L1LEVY)",
-    bloggerBandTitle: "SELURUH ARTIKEL BLOGGER",
+    literatureBandTitle: "Fiksi Wattpad",
+    bloggerBandTitle: "Artikel Blogger",
     readOnWattpad: "Baca di Wattpad",
     readSummary: "Baca",
     openBlogger: "Buka Blog",
@@ -120,7 +120,7 @@ export const dictId = {
     wattpadParts: "Bagian"
   },
   about: {
-    index: "05 // CREATOR DOSSIER",
+    index: "Profil",
     heading: "Profil Pembuat",
     roleLabel: "IDENTITAS",
     affiliationLabel: "AFILIASI AKADEMIK",
@@ -129,12 +129,12 @@ export const dictId = {
     directContactHint: "Seluruh pembaruan kode, tulisan, dan karya visual tersedia terbuka melalui 7 kanal resmi di bawah."
   },
   channels: {
-    index: "06 // CHANNEL RELAY",
+    index: "Kanal Resmi",
     heading: "7 Kanal Resmi",
     lead: "Akses langsung ke seluruh platform sumber berita, repositori unduhan, video, fiksi, dan media sosial.",
     visitChannel: "Kunjungi",
     backToTop: "Ke Atas",
-    footerNote: "Dirancang dalam tema Astral GFX dengan Next.js App Router dan sinkronisasi real-time dari kanal resmi Muhamad Ramli Kusuma Wardhana (Lilevy)."
+    footerNote: "Dirancang dalam tema Astral GFX dengan Next.js App Router dari seluruh kanal resmi Muhamad Ramli Kusuma Wardhana (Lilevy)."
   },
   overlays: {
     closeDrawer: "Tutup panel rincian",

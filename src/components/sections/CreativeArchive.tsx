@@ -89,7 +89,7 @@ export function CreativeArchive({
         <RevealBlock delay={0.05} className="mt-10">
           <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
             <h3 className="font-display text-sm font-bold tracking-[0.12em] text-(--fg-primary) uppercase">
-              04-A // {t.works.videoBandTitle}
+              {t.works.videoBandTitle}
             </h3>
             <a
               href="https://youtube.com/@ramli_rpl?si=5tNh2X252d0jlIA8"
@@ -105,7 +105,7 @@ export function CreativeArchive({
 
           <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
             {featuredVideo && (
-              <div className="liquid-glass rounded-3xl p-4 sm:p-5 lg:col-span-7">
+              <div className="liquid-glass hud-frame hud-scan-line rounded-2xl p-4 sm:p-5 lg:col-span-7">
                 <motion.div
                   key={featuredVideo.id}
                   initial={prefersReduced ? { opacity: 1 } : { opacity: 0.45, scale: 0.985 }}
@@ -119,17 +119,32 @@ export function CreativeArchive({
                       onPlayVideo(featuredVideo.id, featuredVideo.title);
                     }}
                     aria-label={`${t.works.watchInLightbox}: ${featuredVideo.title}`}
-                    className="group relative block aspect-video w-full overflow-hidden rounded-2xl bg-[#0d111c] text-left"
+                    className="group relative block aspect-video w-full overflow-hidden rounded-2xl border border-(--border-subtle) bg-white/4 text-left"
                   >
-                    <img
-                      src={featuredVideo.thumbnail}
-                      alt={featuredVideo.title}
-                      width={960}
-                      height={540}
-                      loading="lazy"
-                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
-                    />
-                    <div className="absolute inset-0 flex items-center justify-center bg-[#161d30]/40 transition-colors group-hover:bg-[#161d30]/25">
+                    {/#shorts?\b/i.test(`${featuredVideo.title} ${featuredVideo.description}`) ? (
+                      <div className="flex h-full w-full items-center justify-center bg-[radial-gradient(circle_at_center,rgba(126,200,255,0.16),transparent_72%)] p-2.5">
+                        <div className="aspect-9/16 h-full overflow-hidden rounded-xl border border-white/25 shadow-xl">
+                          <img
+                            src={featuredVideo.thumbnail}
+                            alt={featuredVideo.title}
+                            width={360}
+                            height={640}
+                            loading="lazy"
+                            className="h-full w-full scale-[1.35] object-cover object-center transition-transform duration-500 group-hover:scale-[1.4]"
+                          />
+                        </div>
+                      </div>
+                    ) : (
+                      <img
+                        src={featuredVideo.thumbnail}
+                        alt={featuredVideo.title}
+                        width={960}
+                        height={540}
+                        loading="lazy"
+                        className="h-full w-full scale-[1.03] object-cover transition-transform duration-500 group-hover:scale-[1.07]"
+                      />
+                    )}
+                    <div className="absolute inset-0 flex items-center justify-center bg-transparent transition-colors group-hover:bg-white/6">
                       <span className="inline-flex min-h-13 items-center gap-2.5 rounded-full bg-[#3b4fc4] px-6 font-display text-xs font-bold tracking-widest text-white uppercase shadow-lg transition-transform group-hover:scale-105">
                         <PlayIcon className="h-4 w-4" />
                         <span>{t.works.watchInLightbox}</span>
@@ -140,7 +155,7 @@ export function CreativeArchive({
                   <div className="mt-4 flex flex-wrap items-start justify-between gap-3">
                     <div className="min-w-0 flex-1">
                       <span className="font-mono-tech text-xs font-semibold text-(--accent-teal)">
-                        YOUTUBE // {formatDateCode(featuredVideo.publishedAt)}
+                        YouTube · {formatDateCode(featuredVideo.publishedAt)}
                       </span>
                       <h4 className="font-display mt-1 text-lg font-bold text-(--fg-primary) sm:text-xl">
                         {featuredVideo.title}
@@ -180,14 +195,29 @@ export function CreativeArchive({
                               : "text-(--fg-primary) hover:bg-(--bg-elevated)"
                           }`}
                         >
-                          <img
-                            src={vid.thumbnail}
-                            alt=""
-                            width={80}
-                            height={45}
-                            loading="lazy"
-                            className="h-11 w-20 shrink-0 rounded-lg border border-black/15 object-cover"
-                          />
+                          {/#shorts?\b/i.test(`${vid.title} ${vid.description}`) ? (
+                            <span className="flex h-11 w-20 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-white/15 bg-white/6">
+                              <span className="aspect-9/16 h-full overflow-hidden rounded-[3px]">
+                                <img
+                                  src={vid.thumbnail}
+                                  alt=""
+                                  width={45}
+                                  height={80}
+                                  loading="lazy"
+                                  className="h-full w-full scale-[1.35] object-cover object-center"
+                                />
+                              </span>
+                            </span>
+                          ) : (
+                            <img
+                              src={vid.thumbnail}
+                              alt=""
+                              width={80}
+                              height={45}
+                              loading="lazy"
+                              className="h-11 w-20 shrink-0 rounded-lg border border-white/15 object-cover"
+                            />
+                          )}
                           <div className="min-w-0 flex-1">
                             <span
                               className={`font-mono-tech block text-[10px] ${
@@ -216,7 +246,7 @@ export function CreativeArchive({
                     <div>
                       <div className="flex items-center justify-between gap-2 font-mono-tech text-[11px]">
                         <span className="rounded-md bg-(--accent-blush-bg) px-2 py-0.5 font-bold text-(--fg-primary)">
-                          {item.code}
+                          {item.platform === "instagram" ? "Instagram" : "TikTok"}
                         </span>
                         <span className="text-(--accent-teal)">{item.tool}</span>
                       </div>
@@ -252,7 +282,7 @@ export function CreativeArchive({
           <div className="lg:col-span-5">
             <div className="mb-4 flex items-center justify-between gap-2">
               <h3 className="font-display text-sm font-bold tracking-[0.12em] text-(--fg-primary) uppercase">
-                04-B // {t.works.literatureBandTitle}
+                {t.works.literatureBandTitle}
               </h3>
               <a
                 href="https://www.wattpad.com/user/L1levy"
@@ -269,7 +299,7 @@ export function CreativeArchive({
             <div className="space-y-4">
               {wattpadWorks.map((work) => (
                 <TiltCard key={work.id}>
-                  <article className="liquid-glass gfx-shimmer-card flex flex-col gap-4 rounded-2xl p-4 sm:flex-row">
+                  <article className="liquid-glass hud-frame gfx-shimmer-card flex flex-col gap-4 rounded-2xl p-4 sm:flex-row">
                     <img
                       src={work.cover}
                       alt={work.title}
@@ -282,7 +312,7 @@ export function CreativeArchive({
                       <div>
                         <div className="flex flex-wrap items-center gap-2 font-mono-tech text-[11px]">
                           <span className="rounded-full bg-(--accent-blush-bg) px-2.5 py-0.5 font-bold text-(--fg-primary)">
-                            {work.code}
+                            Novel
                           </span>
                           <span className="font-semibold text-(--accent-teal)">{work.edition}</span>
                           {typeof work.parts === "number" && work.parts > 0 && (
@@ -327,7 +357,7 @@ export function CreativeArchive({
             <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
               <div>
                 <h3 className="font-display text-sm font-bold tracking-[0.12em] text-(--fg-primary) uppercase">
-                  04-C // {t.works.bloggerBandTitle}
+                  {t.works.bloggerBandTitle}
                 </h3>
                 <p className="font-mono-tech text-xs text-(--fg-muted)">
                   {t.works.postsCountLabel}: {bloggerPosts.length}
@@ -345,17 +375,17 @@ export function CreativeArchive({
               </a>
             </div>
 
-            <div className="overflow-hidden rounded-2xl border border-(--border-subtle) bg-(--bg-canvas)">
+            <div className="liquid-glass hud-frame overflow-hidden rounded-2xl">
               <ul className="divide-y divide-(--border-subtle)">
-                {bloggerPosts.map((post, idx) => (
+                {bloggerPosts.map((post) => (
                   <li
                     key={post.id}
-                    className="flex flex-col justify-between gap-3 p-4 transition-colors hover:bg-(--bg-elevated)/60 sm:flex-row sm:items-center"
+                    className="flex flex-col justify-between gap-3 p-4 transition-colors hover:bg-white/6 sm:flex-row sm:items-center"
                   >
                     <div className="min-w-0 flex-1">
                       <div className="flex flex-wrap items-center gap-2 font-mono-tech text-[11px] text-(--fg-muted)">
                         <span className="font-semibold text-(--accent-teal)">
-                          LOG-{String(idx + 1).padStart(2, "0")}
+                          {locale === "id" ? "Artikel" : "Article"}
                         </span>
                         <span>{formatDateCode(post.publishedAt)}</span>
                       </div>
