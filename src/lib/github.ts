@@ -23,7 +23,7 @@ const KNOWN_PREVIEW_IMAGES: Record<string, string> = {
 
 const KNOWN_ALT_DOWNLOADS: Record<string, { url: string; label: string }> = {
   Lilevy_Comics: {
-    url: "https://www.mediafire.com/file/2btcpnm0sg4ysi1/Lilevy_Comics_V4.0.0.apk/file",
+    url: "https://www.mediafire.com/file/ccedkygayw3abn4/Lilevy_Comics_V4.1.0.apk/file",
     label: "MediaFire"
   }
 };
